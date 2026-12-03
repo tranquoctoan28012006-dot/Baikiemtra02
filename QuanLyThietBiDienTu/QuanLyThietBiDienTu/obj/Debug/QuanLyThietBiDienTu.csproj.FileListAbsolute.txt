@@ -1,0 +1,9 @@
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\bin\Debug\QuanLyThietBiDienTu.exe.config
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\bin\Debug\QuanLyThietBiDienTu.exe
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\bin\Debug\QuanLyThietBiDienTu.pdb
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.Properties.Resources.resources
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.exe
+C:\Users\Admin\Desktop\Baikiemtra02\QuanLyThietBiDienTu\QuanLyThietBiDienTu\obj\Debug\QuanLyThietBiDienTu.pdb

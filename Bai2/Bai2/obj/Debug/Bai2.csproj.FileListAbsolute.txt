@@ -1,0 +1,9 @@
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.Properties.Resources.resources
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\bin\Debug\Bai2.exe.config
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\bin\Debug\Bai2.exe
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\bin\Debug\Bai2.pdb
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.exe
+C:\Users\Admin\Desktop\Baikiemtra02\Bai2\Bai2\obj\Debug\Bai2.pdb
